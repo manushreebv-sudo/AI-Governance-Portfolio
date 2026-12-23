@@ -33,7 +33,6 @@ To build an international career in AI governance, data privacy and technology r
 ## Education
 
 - MSc Law, Innovation and Technology
-- Master of Business Administration (MBA)
 - Bachelor of Computer Applications (BCA)
 
 ## About This Portfolio
